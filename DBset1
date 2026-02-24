@@ -1,0 +1,45 @@
+--create database sampleDB;
+--use sampleDB;
+/*create table customer(
+    id int not null Primary key,
+    name varchar(20) not null,
+    age int not null,
+    address varchar(30) not null,
+    salary decimal(18,3)
+
+)*/
+
+--select * from customer;
+--insert into customer values
+    (1,'Rameez',23,'Karachi',50000.00),
+    (2, 'Khilan', 25, 'Delhi', 1500.02),
+    (3, 'kaushik', 23, 'Kota', 2000.90),
+    (4, 'Chaitali', 25, 'Mumbai', 6500.89),
+    (5, 'Hardik', 27, 'Bhopal', 8500.98),
+    (6, 'Komal', 22, 'Hyderabad', 4500.78),
+    (7, 'Muffy', 24, 'Indore', 10000.77);
+
+
+--update customer
+--set address ='Hyderabad',
+    name='Suhail',
+    age=24,
+    salary=34567.00
+--where id=1;
+
+--select * from customer;
+--delete from customer 
+--where id = 1;
+
+--select * from customer;
+--alter table customer rename to customers;
+--alter table customers add gender varchar(15);
+
+--select * from customers;
+--update customers
+--set gender = 'Male'
+--select * from customers;
+--update customers 
+--set gender = 'Female'
+--where name = 'Komal';
+select * from customers;
